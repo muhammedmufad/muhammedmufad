@@ -11,10 +11,12 @@ I build analytics and machine learning that answer a business question end to en
   AWS data pipelines and PySpark validation automation for insurance and retail clients; 120+ SQL queries and Power BI dashboards for enterprise reporting.
 
 ### Tools
-`Python` `SQL` `PySpark` `AWS (S3, Glue, Athena)` `Snowflake` `Power BI (DAX, Power Query)` `Statistical testing`
+`Python` `SQL` `PySpark` `AWS (S3, Glue, Athena)` `Snowflake` `dbt` `DuckDB` `scikit-learn` `FastAPI` `Docker` `Streamlit` `Power BI (DAX, Power Query)` `Statistical testing & A/B analysis`
 
-### Currently building
-**Order-to-decision pipeline** on public e-commerce data: DuckDB, dbt, forecasting, inventory simulation and A/B analysis, served with FastAPI. Link added when the first module runs.
+### Featured project
+**[Olist order-to-decision pipeline](https://github.com/muhammedmufad/olist-order-to-decision)** · [Live demo](https://olist-order-to-decision.streamlit.app/)
+
+End-to-end analytics on 99k real e-commerce orders: a dbt-tested DuckDB warehouse orchestrated with Prefect, a leak-free late-delivery model validated across time, demand forecasts with calibrated intervals, Monte Carlo stock targets, an A/B test analysis, and a FastAPI service in Docker with drift monitoring.
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/muhammedmufad)
